@@ -1,8 +1,17 @@
-# GridCast — How much electricity will we need tomorrow?
+# GridCast
+
+Compare hourly electricity demand with a 24-hour-ahead forecast, then inspect the errors and prediction intervals.
+
+## Screenshots
+
+<img width="32%" alt="Daily load" src="screen0.jpg"> <img width="32%" alt="Hourly errors" src="screen1.jpg"> <img width="32%" alt="Interval coverage" src="screen2.jpg"> 
+
+Daily load · Hourly errors · Interval coverage
+
+Download [explore.html](explore.html) and open it in a browser to explore these saved results offline.
 
 A 24-hour-ahead load forecast with hourly updates. Gradient boosting cut mean absolute error by **34.3%** against the same hour last week across 8,757 observed test hours in 2018.
 
-![Monthly mean absolute error](results.svg)
 
 | Forecast | Mean absolute error |
 | --- | ---: |

@@ -1,8 +1,17 @@
-# FraudWatch — Which ten transactions should an analyst review today?
+# FraudWatch
+
+Explore how a daily review limit changes which simulated transactions get flagged.
+
+## Screenshots
+
+<img width="32%" alt="Review budget" src="screen0.jpg"> <img width="32%" alt="Model comparison" src="screen1.jpg"> <img width="32%" alt="Flagged value" src="screen2.jpg"> 
+
+Review budget · Model comparison · Flagged value
+
+Download [explore.html](explore.html) and open it in a browser to explore these saved results offline.
 
 A reproducible simulation of a capacity-constrained fraud queue. **60,000 synthetic transactions** cover 120 days. On day 90 the simulator changes the risk associated with foreign transactions to test a shift in behavior.
 
-![Fraud value captured by review strategy](results.svg)
 
 | Strategy at 10 daily reviews | Cases found out of 167 | Fraud value flagged |
 | --- | ---: | ---: |

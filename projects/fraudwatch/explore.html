@@ -1,0 +1,43 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>FraudWatch</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#14201e;color:#eef2f4;font:15px/1.48 Arial,sans-serif;--a:#a8e477;--rule:color-mix(in srgb,currentColor 15%,transparent)}
+main{max-width:500px;margin:auto;padding:0 21px 24px}header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{padding:19px 0;font-size:18px;letter-spacing:-.5px}header b:before{content:' ';display:inline-block;width:8px;height:15px;transform:skew(-17deg);background:var(--a);margin-right:9px}
+small,dt{font-size:12px;letter-spacing:.25px;opacity:.76}nav{border-bottom:1px solid var(--rule);gap:0}
+button{border:0;color:inherit;cursor:pointer;background:none;padding:11px 0;font:inherit;font-size:14px}
+nav button{flex:1;border-bottom:3px solid transparent}button[aria-pressed=true]{color:var(--a);border-color:var(--a);font-weight:bold}
+h1{font-size:25px;line-height:1.18;letter-spacing:-.8px;margin:22px 0 9px}h2{font-size:17px;margin:19px 0 8px}
+.row{padding:12px 0;border-bottom:1px solid var(--rule);font-variant-numeric:tabular-nums}button.row{width:100%;text-align:left}
+strong{font-size:33px;line-height:1.4;letter-spacing:-1px}em{font-style:normal;color:var(--a);font-weight:bold}
+p{margin:9px 0 14px}blockquote{margin:14px 0;padding:12px 14px;font:19px/1.4 Georgia,serif;border-left:3px solid var(--a);background:color-mix(in srgb,var(--a) 7%,transparent)}
+figure{margin:15px auto;position:relative}img{display:block}figure img{width:100%}i{position:absolute;border:2px solid var(--a);box-shadow:0 0 0 1px #222}
+input{width:100%;accent-color:var(--a)}svg{display:block;width:100%;margin:14px 0}
+.bar{height:9px;background:var(--rule);margin:7px 0 15px}.bar div{height:100%;background:var(--a)}
+</style><main><header><b>FraudWatch</b><small id=tag></small></header><nav></nav><section></section></main>
+<script>
+const data={"5":{"logistic_risk":{"alerts":150,"frauds":167,"hits":52,"precision":0.3467,"recall":0.3114,"value_share":0.381,"model_ap":0.2647},"logistic_exposure":{"alerts":150,"frauds":167,"hits":29,"precision":0.1933,"recall":0.1737,"value_share":0.412,"model_ap":0.2647},"boosted_risk":{"alerts":150,"frauds":167,"hits":54,"precision":0.36,"recall":0.3234,"value_share":0.4573,"model_ap":0.261},"boosted_exposure":{"alerts":150,"frauds":167,"hits":38,"precision":0.2533,"recall":0.2275,"value_share":0.4414,"model_ap":0.261}},"10":{"logistic_risk":{"alerts":300,"frauds":167,"hits":79,"precision":0.2633,"recall":0.4731,"value_share":0.5052,"model_ap":0.2647},"logistic_exposure":{"alerts":300,"frauds":167,"hits":49,"precision":0.1633,"recall":0.2934,"value_share":0.5112,"model_ap":0.2647},"boosted_risk":{"alerts":300,"frauds":167,"hits":71,"precision":0.2367,"recall":0.4251,"value_share":0.538,"model_ap":0.261},"boosted_exposure":{"alerts":300,"frauds":167,"hits":61,"precision":0.2033,"recall":0.3653,"value_share":0.5619,"model_ap":0.261}},"20":{"logistic_risk":{"alerts":600,"frauds":167,"hits":92,"precision":0.1533,"recall":0.5509,"value_share":0.5957,"model_ap":0.2647},"logistic_exposure":{"alerts":600,"frauds":167,"hits":74,"precision":0.1233,"recall":0.4431,"value_share":0.6559,"model_ap":0.2647},"boosted_risk":{"alerts":600,"frauds":167,"hits":93,"precision":0.155,"recall":0.5569,"value_share":0.6305,"model_ap":0.261},"boosted_exposure":{"alerts":600,"frauds":167,"hits":73,"precision":0.1217,"recall":0.4371,"value_share":0.6247,"model_ap":0.261}}}
+const nav=document.querySelector('nav'),view=document.querySelector('section')
+const row=(l,v)=>'<div class=row><span>'+l+'</span><b>'+v+'</b></div>'
+const bar=x=>'<div class=bar><div style="width:'+x+'%"></div></div>'
+const pct=x=>(100*x).toFixed(1)+'%'
+const num=x=>Math.round(x).toLocaleString('en-US')
+function start(label,tabs,render){
+ document.querySelector('#tag').textContent=label
+ window.go=i=>{
+  nav.innerHTML=tabs.map((t,k)=>'<button aria-pressed="'+(i===k)+'" onclick="go('+k+')">'+t+'</button>').join('')
+  render(i)
+ }
+ go(0)
+}
+
+let cap=10
+const titles=['Logistic · Risk','Logistic · Exposure','Boosted · Risk','Boosted · Exposure']
+function budget(n){cap=n;go(0)}
+start('Simulation · 30 days',['Capacity','Strategies','Value'],i=>{
+ const group=Object.values(data[cap]),d=group[3]
+ view.innerHTML='<h1>'+['Review capacity','Fraud cases found','Fraud value flagged'][i]+'</h1><small>'+cap+' reviews per day · '+d.alerts+' total alerts</small>'
+ if(!i)view.innerHTML+='<h2>Daily limit</h2>'+[5,10,20].map(n=>'<button class=row onclick="budget('+n+')">'+n+' transactions <em>'+(cap===n?'Selected':'Select')+'</em></button>').join('')+'<h2>Boosted model · Exposure</h2><strong>'+d.hits+' / '+d.frauds+'</strong><br>Fraud cases flagged'+row('Precision',pct(d.precision))+row('Recall',pct(d.recall))
+ else view.innerHTML+=group.map((a,k)=>row(titles[k],i===1?a.hits+' / '+a.frauds:pct(a.value_share))+bar(100*(i===1?a.recall:a.value_share))).join('')+'<p>'+(i===1?'Risk ranks by probability. Exposure multiplies that probability by transaction amount.':'Share of simulated fraud dollars in the review queue. Flagged amounts do not measure recovered funds.')+'</p>'
+})
+
+</script></html>

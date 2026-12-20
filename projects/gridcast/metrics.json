@@ -1,0 +1,83 @@
+{
+  "overall": {
+    "hours": 8757,
+    "weekly_mae": 2642.7,
+    "model_mae": 1737.5,
+    "coverage": 0.8904
+  },
+  "half_width": 4055.2,
+  "monthly": {
+    "1": {
+      "hours": 744,
+      "weekly_mae": 2972.1,
+      "model_mae": 1899.1,
+      "coverage": 0.8575
+    },
+    "2": {
+      "hours": 672,
+      "weekly_mae": 2933.6,
+      "model_mae": 2032.5,
+      "coverage": 0.8363
+    },
+    "3": {
+      "hours": 744,
+      "weekly_mae": 2925.0,
+      "model_mae": 2021.6,
+      "coverage": 0.8925
+    },
+    "4": {
+      "hours": 720,
+      "weekly_mae": 2416.2,
+      "model_mae": 1295.8,
+      "coverage": 0.9431
+    },
+    "5": {
+      "hours": 744,
+      "weekly_mae": 2003.2,
+      "model_mae": 1443.5,
+      "coverage": 0.9126
+    },
+    "6": {
+      "hours": 719,
+      "weekly_mae": 2880.4,
+      "model_mae": 1710.3,
+      "coverage": 0.8985
+    },
+    "7": {
+      "hours": 743,
+      "weekly_mae": 2356.5,
+      "model_mae": 1503.8,
+      "coverage": 0.9327
+    },
+    "8": {
+      "hours": 744,
+      "weekly_mae": 2784.7,
+      "model_mae": 1704.0,
+      "coverage": 0.8938
+    },
+    "9": {
+      "hours": 720,
+      "weekly_mae": 2758.7,
+      "model_mae": 1930.7,
+      "coverage": 0.8764
+    },
+    "10": {
+      "hours": 744,
+      "weekly_mae": 2106.1,
+      "model_mae": 1531.7,
+      "coverage": 0.8844
+    },
+    "11": {
+      "hours": 720,
+      "weekly_mae": 2232.9,
+      "model_mae": 1503.4,
+      "coverage": 0.9417
+    },
+    "12": {
+      "hours": 743,
+      "weekly_mae": 3362.6,
+      "model_mae": 2286.2,
+      "coverage": 0.8129
+    }
+  }
+}

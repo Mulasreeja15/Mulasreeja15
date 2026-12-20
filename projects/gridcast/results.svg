@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 632" font-family="sans-serif" font-size="14" fill="#f3f5ff"><rect width="760" height="632" rx="15" fill="#12192d"/><text x="26" y="34" font-size="20">Monthly forecast error · 2018</text><text x="26" y="63" fill="#b9a4ff">■ Weekly baseline</text><text x="245" y="63" fill="#52e2c4">■ Gradient boosting</text>
+<text x="26" y="98">Jan</text>
+<rect x="158" y="80" width="406.6" height="10" rx="4" fill="#b9a4ff"/><text x="574.6" y="90">2972.1</text>
+<rect x="158" y="96" width="259.8" height="10" rx="4" fill="#52e2c4"/><text x="427.8" y="106">1899.1</text>
+<text x="26" y="142">Feb</text>
+<rect x="158" y="124" width="401.3" height="10" rx="4" fill="#b9a4ff"/><text x="569.3" y="134">2933.6</text>
+<rect x="158" y="140" width="278.0" height="10" rx="4" fill="#52e2c4"/><text x="446.0" y="150">2032.5</text>
+<text x="26" y="186">Mar</text>
+<rect x="158" y="168" width="400.1" height="10" rx="4" fill="#b9a4ff"/><text x="568.1" y="178">2925.0</text>
+<rect x="158" y="184" width="276.6" height="10" rx="4" fill="#52e2c4"/><text x="444.6" y="194">2021.6</text>
+<text x="26" y="230">Apr</text>
+<rect x="158" y="212" width="330.5" height="10" rx="4" fill="#b9a4ff"/><text x="498.5" y="222">2416.2</text>
+<rect x="158" y="228" width="177.3" height="10" rx="4" fill="#52e2c4"/><text x="345.3" y="238">1295.8</text>
+<text x="26" y="274">May</text>
+<rect x="158" y="256" width="274.0" height="10" rx="4" fill="#b9a4ff"/><text x="442.0" y="266">2003.2</text>
+<rect x="158" y="272" width="197.5" height="10" rx="4" fill="#52e2c4"/><text x="365.5" y="282">1443.5</text>
+<text x="26" y="318">Jun</text>
+<rect x="158" y="300" width="394.0" height="10" rx="4" fill="#b9a4ff"/><text x="562.0" y="310">2880.4</text>
+<rect x="158" y="316" width="234.0" height="10" rx="4" fill="#52e2c4"/><text x="402.0" y="326">1710.3</text>
+<text x="26" y="362">Jul</text>
+<rect x="158" y="344" width="322.4" height="10" rx="4" fill="#b9a4ff"/><text x="490.4" y="354">2356.5</text>
+<rect x="158" y="360" width="205.7" height="10" rx="4" fill="#52e2c4"/><text x="373.7" y="370">1503.8</text>
+<text x="26" y="406">Aug</text>
+<rect x="158" y="388" width="380.9" height="10" rx="4" fill="#b9a4ff"/><text x="548.9" y="398">2784.7</text>
+<rect x="158" y="404" width="233.1" height="10" rx="4" fill="#52e2c4"/><text x="401.1" y="414">1704.0</text>
+<text x="26" y="450">Sep</text>
+<rect x="158" y="432" width="377.4" height="10" rx="4" fill="#b9a4ff"/><text x="545.4" y="442">2758.7</text>
+<rect x="158" y="448" width="264.1" height="10" rx="4" fill="#52e2c4"/><text x="432.1" y="458">1930.7</text>
+<text x="26" y="494">Oct</text>
+<rect x="158" y="476" width="288.1" height="10" rx="4" fill="#b9a4ff"/><text x="456.1" y="486">2106.1</text>
+<rect x="158" y="492" width="209.5" height="10" rx="4" fill="#52e2c4"/><text x="377.5" y="502">1531.7</text>
+<text x="26" y="538">Nov</text>
+<rect x="158" y="520" width="305.5" height="10" rx="4" fill="#b9a4ff"/><text x="473.5" y="530">2232.9</text>
+<rect x="158" y="536" width="205.7" height="10" rx="4" fill="#52e2c4"/><text x="373.7" y="546">1503.4</text>
+<text x="26" y="582">Dec</text>
+<rect x="158" y="564" width="460.0" height="10" rx="4" fill="#b9a4ff"/><text x="628.0" y="574">3362.6</text>
+<rect x="158" y="580" width="312.7" height="10" rx="4" fill="#52e2c4"/><text x="480.7" y="590">2286.2</text>
+</svg>

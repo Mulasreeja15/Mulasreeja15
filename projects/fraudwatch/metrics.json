@@ -1,0 +1,157 @@
+{
+  "selected": "boosted_exposure",
+  "validation": {
+    "logistic_risk": {
+      "alerts": 200,
+      "frauds": 78,
+      "hits": 31,
+      "precision": 0.155,
+      "recall": 0.3974,
+      "value_share": 0.3948,
+      "model_ap": 0.1513
+    },
+    "logistic_exposure": {
+      "alerts": 200,
+      "frauds": 78,
+      "hits": 21,
+      "precision": 0.105,
+      "recall": 0.2692,
+      "value_share": 0.5056,
+      "model_ap": 0.1513
+    },
+    "boosted_risk": {
+      "alerts": 200,
+      "frauds": 78,
+      "hits": 29,
+      "precision": 0.145,
+      "recall": 0.3718,
+      "value_share": 0.4937,
+      "model_ap": 0.1642
+    },
+    "boosted_exposure": {
+      "alerts": 200,
+      "frauds": 78,
+      "hits": 23,
+      "precision": 0.115,
+      "recall": 0.2949,
+      "value_share": 0.5646,
+      "model_ap": 0.1642
+    }
+  },
+  "test": {
+    "5": {
+      "logistic_risk": {
+        "alerts": 150,
+        "frauds": 167,
+        "hits": 52,
+        "precision": 0.3467,
+        "recall": 0.3114,
+        "value_share": 0.381,
+        "model_ap": 0.2647
+      },
+      "logistic_exposure": {
+        "alerts": 150,
+        "frauds": 167,
+        "hits": 29,
+        "precision": 0.1933,
+        "recall": 0.1737,
+        "value_share": 0.412,
+        "model_ap": 0.2647
+      },
+      "boosted_risk": {
+        "alerts": 150,
+        "frauds": 167,
+        "hits": 54,
+        "precision": 0.36,
+        "recall": 0.3234,
+        "value_share": 0.4573,
+        "model_ap": 0.261
+      },
+      "boosted_exposure": {
+        "alerts": 150,
+        "frauds": 167,
+        "hits": 38,
+        "precision": 0.2533,
+        "recall": 0.2275,
+        "value_share": 0.4414,
+        "model_ap": 0.261
+      }
+    },
+    "10": {
+      "logistic_risk": {
+        "alerts": 300,
+        "frauds": 167,
+        "hits": 79,
+        "precision": 0.2633,
+        "recall": 0.4731,
+        "value_share": 0.5052,
+        "model_ap": 0.2647
+      },
+      "logistic_exposure": {
+        "alerts": 300,
+        "frauds": 167,
+        "hits": 49,
+        "precision": 0.1633,
+        "recall": 0.2934,
+        "value_share": 0.5112,
+        "model_ap": 0.2647
+      },
+      "boosted_risk": {
+        "alerts": 300,
+        "frauds": 167,
+        "hits": 71,
+        "precision": 0.2367,
+        "recall": 0.4251,
+        "value_share": 0.538,
+        "model_ap": 0.261
+      },
+      "boosted_exposure": {
+        "alerts": 300,
+        "frauds": 167,
+        "hits": 61,
+        "precision": 0.2033,
+        "recall": 0.3653,
+        "value_share": 0.5619,
+        "model_ap": 0.261
+      }
+    },
+    "20": {
+      "logistic_risk": {
+        "alerts": 600,
+        "frauds": 167,
+        "hits": 92,
+        "precision": 0.1533,
+        "recall": 0.5509,
+        "value_share": 0.5957,
+        "model_ap": 0.2647
+      },
+      "logistic_exposure": {
+        "alerts": 600,
+        "frauds": 167,
+        "hits": 74,
+        "precision": 0.1233,
+        "recall": 0.4431,
+        "value_share": 0.6559,
+        "model_ap": 0.2647
+      },
+      "boosted_risk": {
+        "alerts": 600,
+        "frauds": 167,
+        "hits": 93,
+        "precision": 0.155,
+        "recall": 0.5569,
+        "value_share": 0.6305,
+        "model_ap": 0.261
+      },
+      "boosted_exposure": {
+        "alerts": 600,
+        "frauds": 167,
+        "hits": 73,
+        "precision": 0.1217,
+        "recall": 0.4371,
+        "value_share": 0.6247,
+        "model_ap": 0.261
+      }
+    }
+  }
+}
